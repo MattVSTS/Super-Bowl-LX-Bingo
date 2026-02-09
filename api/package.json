@@ -1,0 +1,13 @@
+{
+  "name": "bingo-api",
+  "version": "1.0.0",
+  "description": "Azure Functions for Bingo Sync",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.2.2",
+    "@azure/functions": "^4.0.0"
+  }
+}
